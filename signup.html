@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up — TaskFlow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/analytics.js"></script>
+</head>
+<body data-page="signup">
+<header></header>
+<main>
+  <div class="card form-card">
+    <h1 class="center">Create your free account</h1>
+    <form id="signup-form">
+      <label for="name">Full name</label>
+      <input id="name" name="name" required autocomplete="name">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required autocomplete="email">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required minlength="6" autocomplete="new-password">
+      <label for="source">How did you hear about us?</label>
+      <select id="source" name="source">
+        <option value="search">Google search</option>
+        <option value="social">Social media</option>
+        <option value="friend">A friend</option>
+        <option value="ads">An ad</option>
+        <option value="other">Other</option>
+      </select>
+      <div class="error" hidden></div>
+      <button class="btn" type="submit">Create account</button>
+    </form>
+    <p class="center">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+</main>
+<footer></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — TaskFlow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/analytics.js"></script>
+</head>
+<body data-page="contact">
+<header></header>
+<main>
+  <div class="grid">
+    <div class="card">
+      <h1>Contact us</h1>
+      <p class="muted">Ask about pricing, demos, or anything else.</p>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+        <label for="email">Work email</label>
+        <input id="email" name="email" type="email" required>
+        <label for="company">Company</label>
+        <input id="company" name="company">
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="sales">Sales / pricing</option>
+          <option value="demo">Book a demo</option>
+          <option value="support">Support</option>
+          <option value="other">Other</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Prefer a Google Form?</h2>
+      <div id="google-form">
+        <p class="muted">No Google Form linked yet. To show one here:</p>
+        <ol class="muted">
+          <li>Create a form at <a href="https://forms.google.com" target="_blank" rel="noopener">forms.google.com</a></li>
+          <li>Click <b>Send → &lt;&gt; (Embed)</b> and copy the <code>src</code> URL</li>
+          <li>Paste it into <code>GOOGLE_FORM_EMBED_URL</code> in <code>js/analytics.js</code></li>
+        </ol>
+        <p class="muted"><b>Note:</b> GA4 can't see clicks or submissions inside an embedded Google Form (it's another website inside an iframe). The form above is fully tracked.</p>
+      </div>
+    </div>
+  </div>
+</main>
+<footer></footer>
+<script src="js/app.js"></script>
+</body>
+</html>

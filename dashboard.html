@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — TaskFlow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/analytics.js"></script>
+</head>
+<body data-page="dashboard">
+<header></header>
+<main>
+  <h1>Hi, <span id="user-name"></span> 👋</h1>
+  <p class="muted">Plan: <b id="user-plan"></b> · User ID sent to analytics: <code id="user-id"></code></p>
+  <div class="grid">
+    <div class="card"><h3>To do</h3><p>Write project brief</p><p>Book team meeting</p>
+      <button class="btn btn-small" data-track="task_created" data-column="todo">+ Add task</button></div>
+    <div class="card"><h3>Doing</h3><p>Design homepage</p>
+      <button class="btn btn-small" data-track="task_created" data-column="doing">+ Add task</button></div>
+    <div class="card"><h3>Done</h3><p>Set up analytics ✔</p>
+      <button class="btn btn-small" data-track="task_completed" data-column="done">Mark one done</button></div>
+  </div>
+  <div class="card center" style="margin-top:30px">
+    <h3>Want more boards and reminders?</h3>
+    <a class="btn" href="pricing.html" data-track="cta_click" data-label="dashboard_upgrade">Upgrade plan</a>
+  </div>
+</main>
+<footer></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
